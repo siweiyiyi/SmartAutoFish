@@ -28,7 +28,7 @@ Minecraft 自动钓鱼模组：Java 版（Fabric，客户端模组）与基岩�
 | `fabric-26.2` | 26.2 | 26.2 | 25 | 1.18.2 |
 | `fabric-26.3` | 26.3 | 26.3 | 25 | 1.18.2 |
 
-基岩版：`bedrock/` 目录为行为包 + 资源包（脚本 API `@minecraft/server` 1.14.0），打包后的 `.mcaddon` 见 Releases。
+基岩版：`bedrock/` 目录为行为包 + 资源包（脚本 API `@minecraft/server` 1.14.0）。把 `behavior_pack` 与 `resource_pack` 两个文件夹一起压缩成 zip、扩展名改为 `.mcaddon`，即可直接导入。
 
 依赖版本（Loader / Fabric API / Minecraft）见各模块自己的 `gradle.properties`。
 
