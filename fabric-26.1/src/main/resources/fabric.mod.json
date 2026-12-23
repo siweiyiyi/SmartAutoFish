@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "smartautofish",
+  "version": "${version}",
+  "name": "Smart Auto Fish",
+  "description": "智能自动钓鱼模组 - 支持自选目标掉落物，钓到即停",
+  "authors": ["siweiyiyi"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/smartautofish/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.smartautofish.SmartAutoFishMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

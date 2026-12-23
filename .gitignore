@@ -1,0 +1,27 @@
+# Gradle / build output
+.gradle/
+build/
+*/build/
+*.class
+
+# Local run directories (worlds, logs, self-test output)
+run/
+*/run/
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+Thumbs.db
+.DS_Store
+# Local-only root gradle config (each module builds independently)
+/build.gradle
+/settings.gradle
+/gradle.properties
+/init.gradle

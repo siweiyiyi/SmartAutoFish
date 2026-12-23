@@ -1,0 +1,7 @@
+{
+  "key.smartautofish.toggle": "开关智能钓鱼",
+  "key.smartautofish.gui": "打开智能钓鱼界面",
+  "category.smartautofish": "智能钓鱼",
+  "smartautofish.config.title": "智能钓鱼 - 目标物品配置",
+  "smartautofish.config.desc": "勾选目标掉落物，钓到后自动停止"
+}

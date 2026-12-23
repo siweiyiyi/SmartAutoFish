@@ -1,0 +1,7 @@
+{
+  "key.smartautofish.toggle": "Toggle Smart Auto Fish",
+  "key.smartautofish.gui": "Open Smart Fish GUI",
+  "category.smartautofish": "Smart Auto Fish",
+  "smartautofish.config.title": "Smart Auto Fish - Target Items",
+  "smartautofish.config.desc": "Select target items, auto-stop when caught"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "smartautofish",
+  "version": "${version}",
+  "name": "SmartAutoFish",
+  "description": "智能自动钓鱼 - 支持自选目标掉落物、钓到即停的全自动挂机钓鱼客户端模组",
+  "authors": ["siweiyiyi"],
+  "contact": {
+    "homepage": "https://ifdian.net/a/alltimesarelast"
+  },
+  "license": "MIT",
+  "icon": "assets/smartautofish/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.smartautofish.SmartAutoFishMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21.2",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

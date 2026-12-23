@@ -1,0 +1,9 @@
+{
+  "key.autofish.toggle": "开关自动钓鱼",
+  "key.autofish.config": "打开钓鱼配置",
+  "category.autofish": "智能自动钓鱼",
+  "config.title": "智能自动钓鱼 - 目标物品配置",
+  "config.enable": "开启自动钓鱼",
+  "config.save": "保存",
+  "config.cancel": "取消"
+}
